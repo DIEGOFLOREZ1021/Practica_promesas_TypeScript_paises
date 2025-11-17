@@ -1,0 +1,24 @@
+{
+  "name": "practica_promesas_typescript",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DIEGOFLOREZ1021/Practica_promesas_TypeScript_paises.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/DIEGOFLOREZ1021/Practica_promesas_TypeScript_paises/issues"
+  },
+  "homepage": "https://github.com/DIEGOFLOREZ1021/Practica_promesas_TypeScript_paises#readme",
+  "dependencies": {
+    "typescript": "^5.9.3"
+  }
+}
